@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T14:30:38+05:30",
+ "updatedAt": "2026-12-01T14:45:30+05:30",
  "marketStatus": "Market Close (Statistics Being Finalized)",
  "count": 292,
  "quotes": [
@@ -121,7 +121,7 @@
    "volume": 4208,
    "trades": 24,
    "turnover": 102566.3,
-   "marketCap": 918390000.0
+   "marketCap": 944955000.0
   },
   {
    "symbol": "AFSL.N0000",
@@ -166,7 +166,7 @@
    "volume": 22299,
    "trades": 35,
    "turnover": 285878.2,
-   "marketCap": 6600000000.0
+   "marketCap": 6500000000.0
   },
   {
    "symbol": "AGST.N0000",
@@ -621,17 +621,17 @@
   {
    "symbol": "CALC.U0000",
    "name": "CAL FIVE YEAR CLOSED END FUND (\u201cUnits\u201d)",
-   "price": 12.2,
+   "price": 12.1,
    "previousClose": 11.0,
-   "change": 1.2,
-   "changePct": 10.91,
+   "change": 1.1,
+   "changePct": 10.0,
    "high": 12.2,
    "low": 11.9,
    "open": 11.9,
    "volume": 200,
    "trades": 2,
    "turnover": 2410.0,
-   "marketCap": 10064179906.0
+   "marketCap": 11070597896.6
   },
   {
    "symbol": "CALF.N0000",
@@ -661,15 +661,15 @@
    "volume": 28084,
    "trades": 30,
    "turnover": 350887.9,
-   "marketCap": 25900616812.5
+   "marketCap": 26107821747.0
   },
   {
    "symbol": "CALI.U0000",
    "name": "CAL FIVE YEAR OPTIMUM FUND (\u201cUnits\u201d)",
-   "price": 13.1,
+   "price": 13.0,
    "previousClose": 13.0,
-   "change": 0.1,
-   "changePct": 0.77,
+   "change": 0.0,
+   "changePct": 0.0,
    "high": 13.3,
    "low": 13.0,
    "open": 13.0,
@@ -706,7 +706,7 @@
    "volume": 15149,
    "trades": 10,
    "turnover": 151107.4,
-   "marketCap": 8076128400.0
+   "marketCap": 8412633750.0
   },
   {
    "symbol": "CARE.N0000",
@@ -1296,17 +1296,17 @@
   {
    "symbol": "CSLK.N0000",
    "name": "CABLE SOLUTIONS PLC",
-   "price": 14.0,
+   "price": 14.1,
    "previousClose": 14.4,
-   "change": -0.4,
-   "changePct": -2.78,
+   "change": -0.3,
+   "changePct": -2.08,
    "high": 14.4,
    "low": 14.0,
    "open": 14.3,
    "volume": 150152,
    "trades": 40,
    "turnover": 2117217.8,
-   "marketCap": 6777599040.0
+   "marketCap": 6636399060.0
   },
   {
    "symbol": "CTBL.N0000",
@@ -2046,17 +2046,17 @@
   {
    "symbol": "INME.N0000",
    "name": "INSUREME INSURANCE BROKERS PLC",
-   "price": 2500.0,
+   "price": 2409.25,
    "previousClose": 2606.75,
-   "change": -106.75,
-   "changePct": -4.1,
+   "change": -197.5,
+   "changePct": -7.58,
    "high": 2645.0,
    "low": 2400.0,
    "open": 2639.75,
    "volume": 980,
    "trades": 60,
    "turnover": 2408434.75,
-   "marketCap": 5357627207.5
+   "marketCap": 4951707432.5
   },
   {
    "symbol": "JAT.N0000",
@@ -2101,7 +2101,7 @@
    "volume": 188036,
    "trades": 125,
    "turnover": 3278226.9,
-   "marketCap": 3063930803.2
+   "marketCap": 2977865331.2
   },
   {
    "symbol": "JINS.N0000",
@@ -2151,17 +2151,17 @@
   {
    "symbol": "JXG.N0000",
    "name": "JANASHAKTHI PLC",
-   "price": 9.6,
+   "price": 9.5,
    "previousClose": 9.6,
-   "change": 0.0,
-   "changePct": 0.0,
+   "change": -0.1,
+   "changePct": -1.04,
    "high": 9.8,
    "low": 9.5,
    "open": 9.7,
    "volume": 1679091,
    "trades": 182,
    "turnover": 16002392.8,
-   "marketCap": 22080000000.0
+   "marketCap": 21850000000.0
   },
   {
    "symbol": "KAHA.N0000",
@@ -2631,17 +2631,17 @@
   {
    "symbol": "LUMX.N0000",
    "name": "LUMINEX PLC",
-   "price": 7.8,
+   "price": 7.9,
    "previousClose": 8.0,
-   "change": -0.2,
-   "changePct": -2.5,
+   "change": -0.1,
+   "changePct": -1.25,
    "high": 8.0,
    "low": 7.6,
    "open": 8.0,
    "volume": 21093,
    "trades": 21,
    "turnover": 163726.2,
-   "marketCap": 2170000000.0
+   "marketCap": 2142875000.0
   },
   {
    "symbol": "LVEF.N0000",
@@ -2856,17 +2856,17 @@
   {
    "symbol": "MFPE.N0000",
    "name": "MAHARAJA FOODS PLC",
-   "price": 15.0,
+   "price": 14.8,
    "previousClose": 15.0,
-   "change": 0.0,
-   "changePct": 0.0,
+   "change": -0.2,
+   "changePct": -1.33,
    "high": 15.0,
    "low": 14.7,
    "open": 15.0,
    "volume": 30688,
    "trades": 21,
    "turnover": 456188.7,
-   "marketCap": 2073457020.0
+   "marketCap": 2045810926.4
   },
   {
    "symbol": "MGT.N0000",
@@ -3241,7 +3241,7 @@
    "volume": 29205,
    "trades": 92,
    "turnover": 5422777.0,
-   "marketCap": 61840699449.75
+   "marketCap": 62091066654.0
   },
   {
    "symbol": "PLC.N0000",
@@ -4191,17 +4191,17 @@
   {
    "symbol": "UBF.N0000",
    "name": "UB FINANCE PLC",
-   "price": 2.3,
+   "price": 2.2,
    "previousClose": 2.3,
-   "change": 0.0,
-   "changePct": 0.0,
+   "change": -0.1,
+   "changePct": -4.35,
    "high": 2.3,
    "low": 2.2,
    "open": 2.2,
    "volume": 112530,
    "trades": 28,
    "turnover": 250800.0,
-   "marketCap": 7310516344.1
+   "marketCap": 6992667807.4
   },
   {
    "symbol": "UDPL.N0000",
@@ -4366,7 +4366,7 @@
    "volume": 139168,
    "trades": 50,
    "turnover": 1424771.9,
-   "marketCap": 12740550565.6
+   "marketCap": 12863055859.5
   },
   {
    "symbol": "YORK.N0000",
