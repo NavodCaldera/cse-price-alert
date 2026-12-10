@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T14:30:35+05:30",
+ "updatedAt": "2026-12-10T14:45:23+05:30",
  "marketStatus": "Market Close (Statistics Being Finalized)",
  "count": 281,
  "quotes": [
@@ -121,7 +121,7 @@
    "volume": 105,
    "trades": 3,
    "turnover": 2436.0,
-   "marketCap": 872850000.0
+   "marketCap": 880440000.0
   },
   {
    "symbol": "AGAL.N0000",
@@ -141,17 +141,17 @@
   {
    "symbol": "AGPL.N0000",
    "name": "AGARAPATANA PLANTATIONS PLC",
-   "price": 12.9,
+   "price": 12.6,
    "previousClose": 12.5,
-   "change": 0.4,
-   "changePct": 3.2,
+   "change": 0.1,
+   "changePct": 0.8,
    "high": 12.9,
    "low": 12.6,
    "open": 12.9,
    "volume": 1222,
    "trades": 10,
    "turnover": 15724.8,
-   "marketCap": 6250000000.0
+   "marketCap": 6300000000.0
   },
   {
    "symbol": "AGST.N0000",
@@ -606,17 +606,17 @@
   {
    "symbol": "CALH.N0000",
    "name": "CAPITAL ALLIANCE HOLDINGS PLC",
-   "price": 12.5,
+   "price": 12.6,
    "previousClose": 12.3,
-   "change": 0.2,
-   "changePct": 1.63,
+   "change": 0.3,
+   "changePct": 2.44,
    "high": 12.6,
    "low": 12.2,
    "open": 12.5,
    "volume": 22822,
    "trades": 26,
    "turnover": 279164.3,
-   "marketCap": 25486206943.5
+   "marketCap": 26107821747.0
   },
   {
    "symbol": "CALI.U0000",
@@ -631,7 +631,7 @@
    "volume": 5020,
    "trades": 5,
    "turnover": 64964.0,
-   "marketCap": 2578928892.4
+   "marketCap": 2540148006.8
   },
   {
    "symbol": "CALT.N0000",
@@ -721,7 +721,7 @@
    "volume": 287261,
    "trades": 57,
    "turnover": 2041647.4,
-   "marketCap": 8678900006.0
+   "marketCap": 8802884291.8
   },
   {
    "symbol": "CCS.N0000",
@@ -1221,10 +1221,10 @@
   {
    "symbol": "CSLK.N0000",
    "name": "CABLE SOLUTIONS PLC",
-   "price": 13.6,
+   "price": 13.5,
    "previousClose": 13.5,
-   "change": 0.1,
-   "changePct": 0.74,
+   "change": 0.0,
+   "changePct": 0.0,
    "high": 13.8,
    "low": 13.3,
    "open": 13.8,
@@ -1986,10 +1986,10 @@
   {
    "symbol": "INME.N0000",
    "name": "INSUREME INSURANCE BROKERS PLC",
-   "price": 2555.0,
+   "price": 2567.0,
    "previousClose": 2567.0,
-   "change": -12.0,
-   "changePct": -0.47,
+   "change": 0.0,
+   "changePct": 0.0,
    "high": 2569.75,
    "low": 2555.0,
    "open": 2569.75,
@@ -2041,7 +2041,7 @@
    "volume": 4016,
    "trades": 18,
    "turnover": 67871.0,
-   "marketCap": 2874586764.8
+   "marketCap": 2943439142.4
   },
   {
    "symbol": "JINS.N0000",
@@ -2101,7 +2101,7 @@
    "volume": 368797,
    "trades": 92,
    "turnover": 3624048.3,
-   "marketCap": 22080000000.0
+   "marketCap": 22540000000.0
   },
   {
    "symbol": "KAHA.N0000",
@@ -2566,7 +2566,7 @@
    "volume": 184619,
    "trades": 20,
    "turnover": 1304481.8,
-   "marketCap": 2007250000.0
+   "marketCap": 2034375000.0
   },
   {
    "symbol": "LVEF.N0000",
@@ -2766,10 +2766,10 @@
   {
    "symbol": "MFPE.N0000",
    "name": "MAHARAJA FOODS PLC",
-   "price": 14.4,
+   "price": 14.3,
    "previousClose": 14.3,
-   "change": 0.1,
-   "changePct": 0.7,
+   "change": 0.0,
+   "changePct": 0.0,
    "high": 14.5,
    "low": 14.3,
    "open": 14.5,
@@ -3126,17 +3126,17 @@
   {
    "symbol": "PKME.N0000",
    "name": "DIGITAL MOBILITY SOLUTIONS LANKA PLC",
-   "price": 185.5,
+   "price": 186.0,
    "previousClose": 185.5,
-   "change": 0.0,
-   "changePct": 0.0,
+   "change": 0.5,
+   "changePct": 0.27,
    "high": 186.5,
    "low": 185.0,
    "open": 185.0,
    "volume": 146203,
    "trades": 75,
    "turnover": 27184015.5,
-   "marketCap": 61924155184.5
+   "marketCap": 62091066654.0
   },
   {
    "symbol": "PLC.N0000",
@@ -4021,7 +4021,7 @@
    "volume": 447508,
    "trades": 36,
    "turnover": 1030290.3,
-   "marketCap": 7310516344.1
+   "marketCap": 7628364880.8
   },
   {
    "symbol": "UDPL.N0000",
