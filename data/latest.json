@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T14:30:50+05:30",
+ "updatedAt": "2026-12-11T14:45:29+05:30",
  "marketStatus": "Market Close (Statistics Being Finalized)",
  "count": 279,
  "quotes": [
@@ -111,10 +111,10 @@
   {
    "symbol": "AFS.N0000",
    "name": "ALPHA FIRE SERVICES PLC",
-   "price": 23.5,
+   "price": 23.2,
    "previousClose": 23.2,
-   "change": 0.3,
-   "changePct": 1.29,
+   "change": 0.0,
+   "changePct": 0.0,
    "high": 23.5,
    "low": 23.5,
    "open": 23.5,
@@ -156,17 +156,17 @@
   {
    "symbol": "AGPL.N0000",
    "name": "AGARAPATANA PLANTATIONS PLC",
-   "price": 12.7,
+   "price": 12.8,
    "previousClose": 12.6,
-   "change": 0.1,
-   "changePct": 0.79,
+   "change": 0.2,
+   "changePct": 1.59,
    "high": 13.0,
    "low": 12.7,
    "open": 12.9,
    "volume": 5256,
    "trades": 27,
    "turnover": 67745.1,
-   "marketCap": 6300000000.0
+   "marketCap": 6400000000.0
   },
   {
    "symbol": "AGST.N0000",
@@ -576,17 +576,17 @@
   {
    "symbol": "CALH.N0000",
    "name": "CAPITAL ALLIANCE HOLDINGS PLC",
-   "price": 12.5,
+   "price": 12.3,
    "previousClose": 12.6,
-   "change": -0.1,
-   "changePct": -0.79,
+   "change": -0.3,
+   "changePct": -2.38,
    "high": 12.6,
    "low": 12.2,
    "open": 12.3,
    "volume": 14866,
    "trades": 22,
    "turnover": 183089.3,
-   "marketCap": 26107821747.0
+   "marketCap": 25486206943.5
   },
   {
    "symbol": "CALT.N0000",
@@ -616,7 +616,7 @@
    "volume": 100,
    "trades": 1,
    "turnover": 960.0,
-   "marketCap": 8412633750.0
+   "marketCap": 8076128400.0
   },
   {
    "symbol": "CARE.N0000",
@@ -1186,7 +1186,7 @@
    "volume": 2798,
    "trades": 9,
    "turnover": 38332.6,
-   "marketCap": 6353999100.0
+   "marketCap": 6448132420.0
   },
   {
    "symbol": "CTBL.N0000",
@@ -1911,17 +1911,17 @@
   {
    "symbol": "INME.N0000",
    "name": "INSUREME INSURANCE BROKERS PLC",
-   "price": 2525.0,
+   "price": 2493.25,
    "previousClose": 2567.0,
-   "change": -42.0,
-   "changePct": -1.64,
+   "change": -73.75,
+   "changePct": -2.87,
    "high": 2525.0,
    "low": 2464.5,
    "open": 2500.25,
    "volume": 321,
    "trades": 18,
    "turnover": 803445.0,
-   "marketCap": 5275929430.0
+   "marketCap": 5124351792.5
   },
   {
    "symbol": "JAT.N0000",
@@ -2016,17 +2016,17 @@
   {
    "symbol": "JXG.N0000",
    "name": "JANASHAKTHI PLC",
-   "price": 10.0,
+   "price": 9.9,
    "previousClose": 9.8,
-   "change": 0.2,
-   "changePct": 2.04,
+   "change": 0.1,
+   "changePct": 1.02,
    "high": 10.0,
    "low": 9.8,
    "open": 9.9,
    "volume": 652456,
    "trades": 137,
    "turnover": 6481023.1,
-   "marketCap": 22540000000.0
+   "marketCap": 22770000000.0
   },
   {
    "symbol": "KAHA.N0000",
@@ -2476,7 +2476,7 @@
    "volume": 22920,
    "trades": 15,
    "turnover": 165775.0,
-   "marketCap": 2034375000.0
+   "marketCap": 2007250000.0
   },
   {
    "symbol": "LVEF.N0000",
@@ -2701,7 +2701,7 @@
    "volume": 14692,
    "trades": 8,
    "turnover": 212984.2,
-   "marketCap": 1976695692.4
+   "marketCap": 2004341786.0
   },
   {
    "symbol": "MGT.N0000",
@@ -3046,7 +3046,7 @@
    "volume": 124462,
    "trades": 95,
    "turnover": 23211145.5,
-   "marketCap": 62091066654.0
+   "marketCap": 62257978123.5
   },
   {
    "symbol": "PLC.N0000",
@@ -3976,7 +3976,7 @@
    "volume": 2063325,
    "trades": 57,
    "turnover": 4747168.5,
-   "marketCap": 7628364880.8
+   "marketCap": 7310516344.1
   },
   {
    "symbol": "UCAR.N0000",
@@ -4161,17 +4161,17 @@
   {
    "symbol": "WLTH.N0000",
    "name": "WEALTHTRUST SECURITIES PLC",
-   "price": 9.8,
+   "price": 9.7,
    "previousClose": 9.6,
-   "change": 0.2,
-   "changePct": 2.08,
+   "change": 0.1,
+   "changePct": 1.04,
    "high": 9.8,
    "low": 9.6,
    "open": 9.7,
    "volume": 203215,
    "trades": 58,
    "turnover": 1967018.7,
-   "marketCap": 11760508214.4
+   "marketCap": 11883013508.3
   },
   {
    "symbol": "YORK.N0000",
