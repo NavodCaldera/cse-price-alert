@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T14:30:37+05:30",
+ "updatedAt": "2026-12-16T14:45:29+05:30",
  "marketStatus": "Market Close (Statistics Being Finalized)",
  "count": 283,
  "quotes": [
@@ -2796,17 +2796,17 @@
   {
    "symbol": "MGT.N0000",
    "name": "HAYLEYS FABRIC PLC",
-   "price": 34.4,
+   "price": 34.3,
    "previousClose": 33.4,
-   "change": 1.0,
-   "changePct": 2.99,
+   "change": 0.9,
+   "changePct": 2.69,
    "high": 34.7,
    "low": 33.4,
    "open": 33.4,
-   "volume": 87373,
-   "trades": 62,
-   "turnover": 2949762.5,
-   "marketCap": 14292573094.4
+   "volume": 82373,
+   "trades": 61,
+   "turnover": 2777262.5,
+   "marketCap": 14251024916.8
   },
   {
    "symbol": "MHDL.N0000",
