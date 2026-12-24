@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T14:30:41+05:30",
+ "updatedAt": "2026-12-24T14:45:28+05:30",
  "marketStatus": "Market Close (Statistics Being Finalized)",
  "count": 291,
  "quotes": [
@@ -2406,17 +2406,17 @@
   {
    "symbol": "LHL.N0000",
    "name": "THE  LIGHTHOUSE  HOTEL  PLC",
-   "price": 69.0,
+   "price": 69.7,
    "previousClose": 69.7,
-   "change": -0.7,
-   "changePct": -1.0,
+   "change": 0.0,
+   "changePct": 0.0,
    "high": 69.0,
    "low": 69.0,
    "open": 69.0,
    "volume": 1000,
    "trades": 1,
    "turnover": 69000.0,
-   "marketCap": 3174000000.0
+   "marketCap": 3206200000.0
   },
   {
    "symbol": "LIOC.N0000",
