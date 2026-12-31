@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T14:30:38+05:30",
+ "updatedAt": "2026-12-31T14:45:28+05:30",
  "marketStatus": "Market Close (Statistics Being Finalized)",
  "count": 284,
  "quotes": [
@@ -156,10 +156,10 @@
   {
    "symbol": "AGPL.N0000",
    "name": "AGARAPATANA PLANTATIONS PLC",
-   "price": 12.5,
+   "price": 12.6,
    "previousClose": 12.6,
-   "change": -0.1,
-   "changePct": -0.79,
+   "change": 0.0,
+   "changePct": 0.0,
    "high": 12.9,
    "low": 12.5,
    "open": 12.9,
@@ -616,7 +616,7 @@
    "volume": 12610,
    "trades": 25,
    "turnover": 157708.6,
-   "marketCap": 26107821747.0
+   "marketCap": 26522231616.0
   },
   {
    "symbol": "CALI.U0000",
@@ -651,17 +651,17 @@
   {
    "symbol": "CALU.U0000",
    "name": "CAL THREE YEAR CLOSED END FUND (\u201cUnits\u201d)",
-   "price": 10.0,
+   "price": 10.1,
    "previousClose": 9.9,
-   "change": 0.1,
-   "changePct": 1.01,
+   "change": 0.2,
+   "changePct": 2.02,
    "high": 11.0,
    "low": 10.0,
    "open": 10.6,
    "volume": 1001159,
    "trades": 46,
    "turnover": 11006070.6,
-   "marketCap": 8328507412.5
+   "marketCap": 8496760087.5
   },
   {
    "symbol": "CARE.N0000",
@@ -711,10 +711,10 @@
   {
    "symbol": "CBNK.N0000",
    "name": "CARGILLS BANK PLC",
-   "price": 7.3,
+   "price": 7.2,
    "previousClose": 7.2,
-   "change": 0.1,
-   "changePct": 1.39,
+   "change": 0.0,
+   "changePct": 0.0,
    "high": 7.3,
    "low": 7.1,
    "open": 7.2,
@@ -1221,17 +1221,17 @@
   {
    "symbol": "CSLK.N0000",
    "name": "CABLE SOLUTIONS PLC",
-   "price": 14.0,
+   "price": 13.8,
    "previousClose": 13.7,
-   "change": 0.3,
-   "changePct": 2.19,
+   "change": 0.1,
+   "changePct": 0.73,
    "high": 14.0,
    "low": 13.8,
    "open": 14.0,
    "volume": 101916,
    "trades": 22,
    "turnover": 1407733.9,
-   "marketCap": 6448132420.0
+   "marketCap": 6495199080.0
   },
   {
    "symbol": "CTBL.N0000",
@@ -1971,10 +1971,10 @@
   {
    "symbol": "INME.N0000",
    "name": "INSUREME INSURANCE BROKERS PLC",
-   "price": 2736.75,
+   "price": 2578.25,
    "previousClose": 2578.25,
-   "change": 158.5,
-   "changePct": 6.15,
+   "change": 0.0,
+   "changePct": 0.0,
    "high": 2736.75,
    "low": 2660.0,
    "open": 2664.5,
@@ -2026,7 +2026,7 @@
    "volume": 192386,
    "trades": 58,
    "turnover": 3211373.7,
-   "marketCap": 2926226048.0
+   "marketCap": 2874586764.8
   },
   {
    "symbol": "JINS.N0000",
@@ -2086,7 +2086,7 @@
    "volume": 783525,
    "trades": 99,
    "turnover": 7809919.8,
-   "marketCap": 22540000000.0
+   "marketCap": 23000000000.0
   },
   {
    "symbol": "KAHA.N0000",
@@ -4236,10 +4236,10 @@
   {
    "symbol": "WLTH.N0000",
    "name": "WEALTHTRUST SECURITIES PLC",
-   "price": 9.7,
+   "price": 9.6,
    "previousClose": 9.6,
-   "change": 0.1,
-   "changePct": 1.04,
+   "change": 0.0,
+   "changePct": 0.0,
    "high": 9.7,
    "low": 9.6,
    "open": 9.7,
